@@ -1,0 +1,22 @@
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Arduino build output
+firmware/build/
+*.hex
+*.bin
+*.elf
+*.map
+
+# Secrets / local config
+.env
+.env.*
+credentials*
+*.secret
+secrets/
+
+# Logs and temp
+*.log
+*.tmp
