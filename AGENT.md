@@ -21,14 +21,15 @@ A hardware Garmin GNS530 replica for flight simulation:
 ## Repository layout
 
 ```
-firmware/                     Reference copy of the Arduino sketch
-  GNS530_SwitchBoard.ino      setup(), Timer1 1 ms tick, object wiring
-  AirManagerMessage.cpp/.h    si_message_port wrapper (device: MEGA_2560, channel A)
-  AMCodeDefinitions.h         message IDs sent to Air Manager  <-- contract
-  buttonDefinitions.h         Arduino pin assignments
-  dualRotaryEncoder.cpp/.h    dual/single rotary encoder + push button wrapper
-  MyButton.cpp/.h             button table (14 buttons) + pin mapping
-  timerSetup.h                Timer1 interval config
+arduino/
+  GNS530/                       Reference copy of the Arduino sketch
+    GNS530_SwitchBoard.ino      setup(), Timer1 1 ms tick, object wiring
+    AirManagerMessage.cpp/.h    si_message_port wrapper (device: MEGA_2560, channel A)
+    AMCodeDefinitions.h         message IDs sent to Air Manager  <-- contract
+    buttonDefinitions.h         Arduino pin assignments
+    dualRotaryEncoder.cpp/.h    dual/single rotary encoder + push button wrapper
+    MyButton.cpp/.h             button table (14 buttons) + pin mapping
+    timerSetup.h                Timer1 interval config
 air-manager/
   instrument-logic.lua        video stream instrument (UUID d54d0d6f-...)
   hw-function-logic.lua       message -> simulator command mapping (UUID 1a0f1c97-...)
@@ -57,7 +58,7 @@ repo; only Lua and firmware text belong here.
 3. **Simulator -> display**: `video_stream_add(key, 0, 0, 640, 480)`.
 
 The **message ID contract** is the single most important invariant. IDs are
-defined in `firmware/AMCodeDefinitions.h` and consumed in
+defined in `arduino/GNS530/AMCodeDefinitions.h` and consumed in
 `air-manager/hw-function-logic.lua` (`new_message`). Any change must be made in
 both places, and the README mapping tables must be updated.
 
@@ -90,7 +91,7 @@ panel.
 
 ### Firmware
 
-1. Open `firmware/GNS530_SwitchBoard.ino` in Arduino IDE 2.x.
+1. Open `arduino/GNS530/GNS530_SwitchBoard.ino` in Arduino IDE 2.x.
 2. Board: **Arduino Mega or Mega 2560** (ATmega2560).
 3. Required libraries: `si_message_port`, `TimerInterrupt`, `Button`,
    `RotaryEncoder`, `Adafruit_TLC59711`, `Vector`.

@@ -199,17 +199,21 @@ flowchart LR
 GNS530-Simulator/
 ├─ README.md                         <- den här guiden
 ├─ AGENT.md                          <- instruktioner för AI-agenter
-├─ firmware/                         <- referenskopia av Arduino-sketchen
-│  ├─ GNS530_SwitchBoard.ino
-│  ├─ AirManagerMessage.cpp/.h
-│  ├─ AMCodeDefinitions.h
-│  ├─ buttonDefinitions.h
-│  ├─ dualRotaryEncoder.cpp/.h
-│  ├─ MyButton.cpp/.h
-│  └─ timerSetup.h
-└─ air-manager/
-   ├─ instrument-logic.lua           <- videoström-instrumentet
-   └─ hw-function-logic.lua          <- knapp/vred-mappningen
+├─ arduino/
+│  └─ GNS530/                        <- referenskopia av Arduino-sketchen
+│     ├─ GNS530_SwitchBoard.ino
+│     ├─ AirManagerMessage.cpp/.h
+│     ├─ AMCodeDefinitions.h
+│     ├─ buttonDefinitions.h
+│     ├─ dualRotaryEncoder.cpp/.h
+│     ├─ MyButton.cpp/.h
+│     └─ timerSetup.h
+├─ air-manager/
+│  ├─ instrument-logic.lua           <- videoström-instrumentet
+│  └─ hw-function-logic.lua          <- knapp/vred-mappningen
+└─ docs/
+   ├─ GNS530-Simulator-Guide.pdf     <- den här guiden som PDF
+   └─ images/                        <- figurerna i PDF:en
 ```
 
 Originalfilerna som används av programvaran ligger på:
@@ -228,7 +232,7 @@ Kopiorna i repot är **referens/spegling** – ändra alltid originalet och synk
 
 ### Snabbstart (TL;DR)
 
-1. Ladda upp `firmware/GNS530_SwitchBoard.ino` till Arduino Mega Pro Mini.
+1. Ladda upp `arduino/GNS530/GNS530_SwitchBoard.ino` till Arduino Mega Pro Mini.
 2. Anslut Arduino till Raspberry Pi 4 via USB.
 3. Starta Air Manager 5.3 på simdatorn och Air Manager Player på Pi:n.
 4. Lägg till instrumentet (videoström) på Pi:ns panel.
@@ -357,7 +361,7 @@ Varje fysisk händelse skickas som ett `message_id` med `payload`:
 - **Knappar:** `payload = 1` vid tryck, `payload = 0` vid släpp.
 - **Vred:** `payload = 1` medurs, `payload = -1` moturs.
 
-> Koderna definieras i `firmware/AMCodeDefinitions.h` och måste alltid matcha
+> Koderna definieras i `arduino/GNS530/AMCodeDefinitions.h` och måste alltid matcha
 > `air-manager/hw-function-logic.lua`.
 
 ### Knappar

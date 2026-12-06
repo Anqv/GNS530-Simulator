@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 720" role="img" aria-label="Systemöversikt">
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="135%">
+      <feDropShadow dx="0" dy="5" stdDeviation="9" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1100" height="720" rx="22" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="1099" height="719" rx="22" fill="none" stroke="#e2e8f0"/>
+
+  <!-- Simdator -->
+  <g filter="url(#sh)">
+    <rect x="30" y="30" width="1040" height="130" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+  <rect x="30" y="36" width="8" height="118" rx="4" fill="#1f6feb"/>
+  <text x="58" y="66" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Simdator (Windows)</text>
+  <text x="58" y="86" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">kör simulatorn och Air Manager</text>
+  <rect x="58" y="104" width="175" height="44" rx="10" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="72" y="131" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">X-Plane 12</text>
+  <rect x="248" y="104" width="175" height="44" rx="10" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="262" y="131" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">MSFS 2024</text>
+  <rect x="438" y="104" width="230" height="44" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="452" y="131" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#334155">renderar GNS530</text>
+
+  <line x1="550" y1="166" x2="550" y2="194" stroke="#94a3b8" stroke-width="2.5" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="575" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#475569">SimConnect / X-Plane-plugin  ·  videoström</text>
+
+  <!-- Air Manager -->
+  <g filter="url(#sh)">
+    <rect x="30" y="200" width="1040" height="130" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+  <rect x="30" y="206" width="8" height="118" rx="4" fill="#0e9f6e"/>
+  <text x="58" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Air Manager 5.3 (simdator)</text>
+  <text x="58" y="256" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">instrument + hårdvarufunktion</text>
+  <rect x="58" y="274" width="300" height="44" rx="10" fill="#ecfdf5" stroke="#a7f3d0"/>
+  <text x="72" y="301" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">Instrument  ·  videoström</text>
+  <rect x="373" y="274" width="400" height="44" rx="10" fill="#ecfdf5" stroke="#a7f3d0"/>
+  <text x="387" y="301" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">Hårdvarufunktion  ·  knappar &amp; vred</text>
+
+  <line x1="550" y1="336" x2="550" y2="364" stroke="#94a3b8" stroke-width="2.5" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="575" y="356" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#475569">Nätverk  ·  videoström + händelser</text>
+
+  <!-- Raspberry Pi -->
+  <g filter="url(#sh)">
+    <rect x="30" y="370" width="1040" height="130" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+  <rect x="30" y="376" width="8" height="118" rx="4" fill="#d97706"/>
+  <text x="58" y="406" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Raspberry Pi 4</text>
+  <text x="58" y="426" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">kör Air Manager Player</text>
+  <rect x="58" y="444" width="280" height="44" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="72" y="471" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">Air Manager Player 5.3</text>
+  <rect x="353" y="444" width="250" height="44" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="367" y="471" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">5" skärm 640×480</text>
+
+  <line x1="550" y1="506" x2="550" y2="534" stroke="#94a3b8" stroke-width="2.5" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="575" y="526" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#475569">USB  ·  SiMessagePort</text>
+
+  <!-- Panel -->
+  <g filter="url(#sh)">
+    <rect x="30" y="540" width="1040" height="150" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+  <rect x="30" y="546" width="8" height="138" rx="4" fill="#7c3aed"/>
+  <text x="58" y="576" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">GNS530-panel</text>
+  <text x="58" y="596" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">fysisk ram med knappar och vred</text>
+  <rect x="58" y="614" width="330" height="52" rx="10" fill="#f5f3ff" stroke="#ddd6fe"/>
+  <text x="72" y="645" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">Arduino Mega Pro Mini (ATmega2560)</text>
+  <rect x="403" y="614" width="250" height="52" rx="10" fill="#f5f3ff" stroke="#ddd6fe"/>
+  <text x="417" y="645" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">Knappar &amp; dubbla vred</text>
+  <rect x="668" y="614" width="320" height="52" rx="10" fill="#f5f3ff" stroke="#ddd6fe"/>
+  <text x="682" y="645" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">TLC59711  ·  bakgrundsbelysning</text>
+</svg>
